@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Amazing World of Cameras</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Georgia, serif;
+            background-color: #f5eedc;
+            color: #3e2c1c;
+            line-height: 1.7;
+        }
+
+        header {
+            background: linear-gradient(135deg, #382416, #79512b);
+            color: #fff4d6;
+            text-align: center;
+            padding: 35px 15px;
+            border-bottom: 5px solid #c6a15b;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 19px;
+            font-style: italic;
+            margin: 10px 0 0;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: #fffaf0;
+            border: 2px solid #c6a15b;
+            border-radius: 12px;
+            padding: 22px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+        }
+
+        .card h2 {
+            text-align: center;
+            color: #79512b;
+            font-size: 26px;
+            margin-top: 0;
+            border-bottom: 2px solid #c6a15b;
+            padding-bottom: 10px;
+        }
+
+        .camera-image {
+            width: 100%;
+            height: 280px;
+            object-fit: contain;
+            background-color: #f5eedc;
+            border: 1px solid #c6a15b;
+            border-radius: 8px;
+        }
+
+        .image-caption {
+            text-align: center;
+            font-style: italic;
+            color: #79512b;
+            margin-top: 8px;
+        }
+
+        ul {
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 14px;
+        }
+
+        .fun-fact {
+            background-color: #f2e2b9;
+            border-left: 5px solid #b88a35;
+            border-radius: 6px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        .fun-fact h3 {
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: #79512b;
+        }
+
+        .fun-fact p {
+            margin: 0;
+        }
+
+        .extra-section {
+            background-color: #fffaf0;
+            border: 2px solid #c6a15b;
+            border-radius: 12px;
+            margin-top: 25px;
+            padding: 22px;
+        }
+
+        .extra-section h2 {
+            color: #79512b;
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th {
+            background-color: #79512b;
+            color: #fff4d6;
+            padding: 12px;
+        }
+
+        td {
+            border: 1px solid #c6a15b;
+            padding: 12px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f5eedc;
+        }
+
+        .conclusion {
+            background-color: #fffaf0;
+            border: 2px solid #c6a15b;
+            border-radius: 12px;
+            margin-top: 25px;
+            padding: 22px;
+            text-align: center;
+        }
+
+        .conclusion h2 {
+            color: #79512b;
+            margin-top: 0;
+        }
+
+        footer {
+            background-color: #382416;
+            color: #fff4d6;
+            text-align: center;
+            padding: 20px;
+            margin-top: 25px;
+            border-top: 4px solid #c6a15b;
+        }
+
+        @media (max-width: 700px) {
+            .comparison {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .camera-image {
+                height: 250px;
+            }
+
+            td, th {
+                padding: 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Amazing World of Cameras</h1>
+    <p>From Capturing History to Capturing Every Moment</p>
+</header>
+
+<div class="container">
+
+    <div class="intro">
+        Discover the fascinating journey of cameras,
+        from early photographic inventions to modern
+        digital cameras and smartphones.
+    </div>
+
+    <div class="comparison">
+
+        <!-- CAMERAS IN THE PAST -->
+
+        <section class="card">
+
+            <h2>Cameras in the Past</h2>
+
+            <img src="past-camera.jpg"
+                 alt="Vintage camera from the past"
+                 class="camera-image">
+
+            <p class="image-caption">
+                A Glimpse into the Past
+            </p>
+
+            <p>
+                Before cameras were invented, people
+                depended on paintings and drawings to
+                preserve memories. The invention of
+                photography changed the way people
+                recorded their lives and history.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Camera Obscura:</strong>
+                    An early optical device that projected
+                    an image through a small opening onto
+                    a surface. It helped scientists and
+                    artists understand how images are formed.
+                </li>
+
+                <li>
+                    <strong>The First Photograph:</strong>
+                    Around 1826 or 1827, Joseph Nicéphore
+                    Niépce created the earliest surviving
+                    photograph taken with a camera.
+                </li>
+
+                <li>
+                    <strong>Daguerreotype Cameras:</strong>
+                    Introduced in 1839, these cameras
+                    produced detailed photographs on
+                    specially prepared metal plates.
+                </li>
+
+                <li>
+                    <strong>Box Cameras:</strong>
+                    Simple and affordable cameras that
+                    made photography accessible to
+                    ordinary people. Kodak introduced
+                    its famous camera in 1888.
+                </li>
+
+                <li>
+                    <strong>Film Cameras:</strong>
+                    These cameras captured photographs
+                    on light-sensitive photographic film.
+                    The film had to be chemically developed
+                    before the photographs could be viewed.
+                </li>
+
+                <li>
+                    <strong>Instant Cameras:</strong>
+                    Popularized by Polaroid from 1948,
+                    these cameras allowed people to
+                    obtain photographs shortly after
+                    taking them.
+                </li>
+
+                <li>
+                    <strong>SLR Cameras:</strong>
+                    Single-Lens Reflex cameras allowed
+                    photographers to see through the
+                    same lens used to capture the image.
+                </li>
+            </ul>
+
+            <div class="fun-fact">
+                <h3>💡 Fun Fact</h3>
+
+                <p>
+                    The earliest surviving camera
+                    photograph required a very long
+                    exposure, lasting many hours or
+                    possibly even days. Today, a camera
+                    can capture a photograph in a
+                    fraction of a second!
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CAMERAS IN THE PRESENT -->
+
+        <section class="card">
+
+            <h2>Cameras in the Present</h2>
+
+            <img src="present-camera.jpg"
+                 alt="Modern digital camera"
+                 class="camera-image">
+
+            <p class="image-caption">
+                A Glimpse into the Present
+            </p>
+
+            <p>
+                Today, cameras are faster, smarter and
+                more advanced than ever before.
+                They can capture high-quality photographs,
+                record videos and preserve thousands of
+                memories digitally.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Digital Cameras:</strong>
+                    Use electronic image sensors instead
+                    of photographic film. Pictures are
+                    stored digitally on memory cards
+                    or internal storage.
+                </li>
+
+                <li>
+                    <strong>DSLR Cameras:</strong>
+                    Digital Single-Lens Reflex cameras
+                    offer interchangeable lenses and
+                    advanced controls for photography.
+                </li>
+
+                <li>
+                    <strong>Mirrorless Cameras:</strong>
+                    Modern cameras without the traditional
+                    reflex mirror. They can offer compact
+                    designs, fast autofocus and excellent
+                    image quality.
+                </li>
+
+                <li>
+                    <strong>Smartphone Cameras:</strong>
+                    Allow people to capture, edit and share
+                    photographs instantly using their
+                    mobile phones.
+                </li>
+
+                <li>
+                    <strong>Action Cameras:</strong>
+                    Small and durable cameras designed
+                    for adventures, sports and outdoor
+                    activities.
+                </li>
+
+                <li>
+                    <strong>Drone Cameras:</strong>
+                    Capture photographs and videos
+                    from the sky, providing amazing
+                    aerial views.
+                </li>
+
+                <li>
+                    <strong>AI-Powered Cameras:</strong>
+                    Use artificial intelligence to
+                    recognize faces, improve lighting,
+                    reduce blur and enhance photographs.
+                </li>
+            </ul>
+
+            <div class="fun-fact">
+                <h3>💡 Fun Fact</h3>
+
+                <p>
+                    Modern cameras can capture thousands
+                    of photographs, recognize faces,
+                    automatically focus on moving objects
+                    and even take clear pictures in
+                    very low-light conditions!
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- HOW CAMERAS WORK -->
+
+    <section class="extra-section">
+
+        <h2>How Does a Camera Work?</h2>
+
+        <p>
+            Both traditional and modern cameras work
+            by collecting light to create an image.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Lens:</strong>
+                Collects and focuses light from an object.
+            </li>
+
+            <li>
+                <strong>Aperture:</strong>
+                Controls how much light enters the camera.
+            </li>
+
+            <li>
+                <strong>Shutter:</strong>
+                Controls how long light is allowed
+                to reach the film or image sensor.
+            </li>
+
+            <li>
+                <strong>Film or Image Sensor:</strong>
+                Captures the light and records the image.
+            </li>
+
+            <li>
+                <strong>Storage:</strong>
+                Traditional cameras preserve images
+                on photographic film, while digital
+                cameras store them electronically.
+            </li>
+        </ul>
+
+    </section>
+
+    <!-- HISTORY TIMELINE -->
+
+    <section class="extra-section">
+
+        <h2>The Journey of Photography</h2>
+
+        <ul>
+            <li>
+                <strong>Ancient Times:</strong>
+                The principles behind the camera
+                obscura were discovered and studied.
+            </li>
+
+            <li>
+                <strong>1826–1827:</strong>
+                The earliest surviving camera
+                photograph was created.
+            </li>
+
+            <li>
+                <strong>1839:</strong>
+                Daguerreotype photography was
+                publicly introduced.
+            </li>
+
+            <li>
+                <strong>1888:</strong>
+                Kodak introduced a camera that
+                simplified photography for the public.
+            </li>
+
+            <li>
+                <strong>1948:</strong>
+                Polaroid introduced its first
+                commercially available instant camera.
+            </li>
+
+            <li>
+                <strong>1975:</strong>
+                Steven Sasson, an engineer at Kodak,
+                developed a pioneering digital camera.
+            </li>
+
+            <li>
+                <strong>2000s:</strong>
+                Digital cameras and camera phones
+                became increasingly popular.
+            </li>
+
+            <li>
+                <strong>Present Day:</strong>
+                Smartphones, mirrorless cameras,
+                drones and artificial intelligence
+                continue to transform photography.
+            </li>
+        </ul>
+
+    </section>
+
+    <!-- COMPARISON TABLE -->
+
+    <section class="extra-section">
+
+        <h2>Past vs Present – A Comparison</h2>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <tr>
+                    <th>Feature</th>
+                    <th>Past Cameras</th>
+                    <th>Present Cameras</th>
+                </tr>
+
+                <tr>
+                    <td>Technology</td>
+                    <td>Mechanical and photographic film</td>
+                    <td>Electronic and digital</td>
+                </tr>
+
+                <tr>
+                    <td>Image Storage</td>
+                    <td>Film rolls or photographic plates</td>
+                    <td>Memory cards and digital storage</td>
+                </tr>
+
+                <tr>
+                    <td>Photo Capacity</td>
+                    <td>Limited by the film roll</td>
+                    <td>Thousands, depending on storage</td>
+                </tr>
+
+                <tr>
+                    <td>Viewing Photos</td>
+                    <td>Usually after developing film</td>
+                    <td>Instantly on a screen</td>
+                </tr>
+
+                <tr>
+                    <td>Editing</td>
+                    <td>Manual and darkroom techniques</td>
+                    <td>Digital editing and AI tools</td>
+                </tr>
+
+                <tr>
+                    <td>Sharing</td>
+                    <td>Physical photographs</td>
+                    <td>Instant online sharing</td>
+                </tr>
+
+                <tr>
+                    <td>Focusing</td>
+                    <td>Often manual</td>
+                    <td>Advanced automatic focusing</td>
+                </tr>
+
+                <tr>
+                    <td>Video Recording</td>
+                    <td>Separate movie cameras were often used</td>
+                    <td>High-definition and 4K videos</td>
+                </tr>
+
+                <tr>
+                    <td>Special Features</td>
+                    <td>Traditional photographic controls</td>
+                    <td>Face detection, night mode and AI</td>
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- IMPORTANCE OF CAMERAS -->
+
+    <section class="extra-section">
+
+        <h2>Why Are Cameras Important?</h2>
+
+        <ul>
+            <li>
+                Preserve precious family memories
+                and special occasions.
+            </li>
+
+            <li>
+                Record historical events for
+                future generations.
+            </li>
+
+            <li>
+                Help scientists explore nature,
+                wildlife and outer space.
+            </li>
+
+            <li>
+                Support doctors in medical
+                imaging and examinations.
+            </li>
+
+            <li>
+                Help journalists document
+                important events.
+            </li>
+
+            <li>
+                Enable creativity through
+                photography, filmmaking and art.
+            </li>
+
+            <li>
+                Improve communication through
+                video calls and online education.
+            </li>
+        </ul>
+
+        <div class="fun-fact">
+
+            <h3>💡 Did You Know?</h3>
+
+            <p>
+                The word "photography" comes from
+                Greek words meaning "light" and
+                "drawing." Photography literally
+                means drawing with light!
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CONCLUSION -->
+
+    <section class="conclusion">
+
+        <h2>The Evolution of Cameras</h2>
+
+        <p>
+            From large wooden cameras and photographic
+            plates to compact digital cameras and
+            intelligent smartphones, photography has
+            undergone an incredible transformation.
+        </p>
+
+        <p>
+            Although the technology has changed,
+            the purpose remains the same: to capture
+            precious moments, preserve memories and
+            tell stories that can be shared across
+            generations.
+        </p>
+
+        <p>
+            <strong>
+                Yesterday's cameras captured history.
+                Today's cameras capture the world.
+            </strong>
+        </p>
+
+    </section>
+
+</div>
+
+<footer>
+
+    <strong>My Heritage Collection</strong>
+
+    <p>Exploring the Past • Understanding the Present</p>
+
+    <p>Preserving Memories Across Generations</p>
+
+</footer>
+
+</body>
+</html>
